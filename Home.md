@@ -21,3 +21,8 @@
 
 Eclipse comes with EGIT plugin for this purpose, to see all the available actions press the right click mouse button on the project and go to Team. If you would like to do commit, push and pull via keyboard shortcuts instead of mouse clicks, follow this guide for setting up the shortcuts:
 https://stackoverflow.com/questions/9674585/eclipse-git-keyboard-shortcut-how-to-use
+
+# Useful links
+
+* Lego Mindstorms EV3 help: https://ev3-help-online.api.education.lego.com/Retail/en-us/page.html?Path=editor%2findex.html
+Click on General and then read about the sensors!
