@@ -16,3 +16,8 @@
     1. Download and install GIT together with the GIT shell, open the GIT shell, position yourself in the directory where you want to have the repo stored and run the following command:
     `git clone https://github.com/philipdexter/robopet.git`
     Next step is to open Eclipse, go to File->Import and in the new window choose General -> Existing projects into workspace, press Next, in the new window press Browse next to the Select root directory option, locate the folder where you unpacked the ZIP, select it and press OK. If you see the himom project and its checkbox is checked then simply press Finish.
+
+#Doing GIT actions from Eclipse
+
+Eclipse comes with EGIT plugin for this purpose, to see all the available actions press the right click mouse button on the project and go to Team. If you would like to do commit, push and pull via keyboard shortcuts instead of mouse clicks, follow this guide for setting up the shortcuts:
+https://stackoverflow.com/questions/9674585/eclipse-git-keyboard-shortcut-how-to-use
