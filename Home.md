@@ -11,9 +11,8 @@
 
 1. Our repo is remotely stored on GitHub. You need to create an account on GitHub first, if you already do not have it. Our repo can be found here: https://github.com/philipdexter/robopet
 1. To be able to push to the repo, you need to send your Github username to Philip.
-1. To fetch the repo you have 3 options:
-    1. Open the repo page in the browser, there press button "Clone or download" and then choose Download ZIP. Unpack the ZIP. Open Eclipse, go to File->Import and in the new window choose General -> Existing projects into workspace, press Next, in the new window press Browse next to the Select root directory option, locate the folder where you unpacked the ZIP, select it and press OK. If you see the himom project and its checkbox is checked then simply press Finish.
+1. To fetch the repo you have 2 options:
+    1. Open the repo page in the browser, there press button "Clone or download" and then copy the provided URL (`https://github.com/philipdexter/robopet.git`). Open Eclipse, go to File->Import and in the new window choose Git -> Projects from Git -> Clone URI. In the next screen paste the copied URL into the URI field. Then press four times Next button and in the last screen press Finish.
     1. Download and install GIT together with the GIT shell, open the GIT shell, position yourself in the directory where you want to have the repo stored and run the following command:
     `git clone https://github.com/philipdexter/robopet.git`
-    Then follow the steps listed above in a. option starting from "Open Eclipse".
-    1. Open Eclipse, go to Help->Eclipse marketplace and install EGit.
+    Next step is to open Eclipse, go to File->Import and in the new window choose General -> Existing projects into workspace, press Next, in the new window press Browse next to the Select root directory option, locate the folder where you unpacked the ZIP, select it and press OK. If you see the himom project and its checkbox is checked then simply press Finish.
