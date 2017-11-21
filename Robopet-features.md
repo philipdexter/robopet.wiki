@@ -5,8 +5,7 @@ Pressing?
 
 ## Feature #1 Find the Yellow
 
-**ABANDONED** Robopet is colorblind
-_Mahyar Johan Philip Pablo_
+**ABANDONED** Robopet is colorblind _(Mahyar Johan Philip Pablo_)
 
 
 ## Feature #2 beaconFinder 
