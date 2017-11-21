@@ -24,6 +24,8 @@ https://stackoverflow.com/questions/9674585/eclipse-git-keyboard-shortcut-how-to
 
 # Useful links
 
+*Link to the API webpage:
+http://www.lejos.org/ev3/docs/
 * Lego Mindstorms EV3 help: https://ev3-help-online.api.education.lego.com/Retail/en-us/page.html?Path=editor%2findex.html
 Click on General and then read about the sensors!
 * API documentation for Java: http://www.lejos.org/ev3/docs/lejos/hardware/sensor/EV3IRSensor.html 
