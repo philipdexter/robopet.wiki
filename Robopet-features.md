@@ -1,19 +1,19 @@
-# How do you select the features
+## How do you select the features
 
 Pressing?
 
-# Feature #1 Find the Yellow
+## Feature #1 Find the Yellow
 
 **ABANDONED** Robopet is colorblind
 _Mahyar Johan Philip Pablo_
 
-# Feature #2 beaconFinder 
+## Feature #2 beaconFinder 
 **ON GOING**
 
-# Feature #3 BeeperBooper
+## Feature #3 BeeperBooper
 **DONE** Demo DONE 14th November. Yeah guys! Well done 👍 
 
-# Feature #4 Avoid obstacles
+## Feature #4 Avoid obstacles
 *IN PROGRESS**
 
 
