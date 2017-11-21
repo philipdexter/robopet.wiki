@@ -4,16 +4,16 @@ Pressing?
 
 # Feature #1 Find the Yellow
 
-Mahyar Johan Philip Pablo
-Abandoned. Robopet is colorblind
+**ABANDONED** Robopet is colorblind
+_Mahyar Johan Philip Pablo_
 
 # Feature #2 beaconFinder 
+**ON GOING**
 
 # Feature #3 BeeperBooper
-Feature DONE. Demo DONE 14th November. Yeah guys! Well done 👍 
+**DONE** Demo DONE 14th November. Yeah guys! Well done 👍 
 
 # Feature #4 Avoid obstacles
-In progress
-
+*IN PROGRESS**
 
 
