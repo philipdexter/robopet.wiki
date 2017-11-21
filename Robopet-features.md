@@ -7,12 +7,13 @@ Pressing?
 Mahyar Johan Philip Pablo
 Abandoned. Robopet is colorblind
 
-# Feature #2
+# Feature #2 beaconFinder 
 
-# Feature #3
+# Feature #3 BeeperBooper
+Feature DONE. Demo DONE 14th November. Yeah guys! Well done 👍 
 
 # Feature #4 Avoid obstacles
-
+In progress
 
 
 
